@@ -22,6 +22,16 @@ export default function MiscPage() {
 							<div className="border-l-2 border-zinc-700 pl-4 space-y-4">
 								<div>
 									<div className="flex justify-between items-start mb-2">
+										<h5 className="font-medium text-zinc-100">BNAIC/BeNeLearn 2026</h5>
+										<span className="text-sm text-zinc-500">21/10/2026</span>
+									</div>
+									<p className="text-zinc-400">
+										I presented a demonstration of C4Fairness.
+									</p>
+								</div>
+
+								<div>
+									<div className="flex justify-between items-start mb-2">
 										<h5 className="font-medium text-zinc-100">VU AI in Education</h5>
 										<span className="text-sm text-zinc-500">16/04/2025</span>
 									</div>
