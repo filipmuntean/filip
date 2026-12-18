@@ -43,6 +43,13 @@ const talks: {
 	links?: { label: string; href: string }[];
 }[] = [
 	{
+		title: "BNAIC/BeNeLearn 2026 — C4Fairness demo",
+		description: "I presented a demonstration of C4Fairness.",
+		location: "Maastricht, The Netherlands",
+		date: "21/10/2026",
+		links: [{ label: "Project", href: "/projects/c4fairness" }],
+	},
+	{
 		title: "VPH 2026 — Clustering 4 Fairness",
 		description:
 			"c4fairness, the open-source package I developed for locating prediction-error disparities by clustering a model's test set, was presented at this conference.",
